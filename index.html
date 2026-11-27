@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JDM Cars & Parts | Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER + NAV -->
+  <header id="top"></header>
+    <h1>JDM Cars & Parts</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="costs.html">Import Costs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SECTION 1: What is JDM? -->
+    <section id="what-is-jdm">
+      <h2>What Is JDM?</h2>
+      <p>
+        JDM stands for Japanese Domestic Market. These are cars built to be
+        sold in Japan, not the US, so many of them were never offered here.
+      </p>
+      <img src="images/R34_banner.png"
+           alt="A white 1999 Nissan Skyline GT-R V-Spec at night in front of a city skyline">
+    </section>
+
+    <!-- SECTION 2: The 25-Year Rule -->
+    <section id="25-year-rule">
+      <h2>The 25-Year Rule</h2>
+      <p>
+        The 25-year rule is a U.S. federal law (from the Imported Vehicle Safety Compliance Act of 1988)
+        that allows vehicles at least 25 years old from their exact month of manufacture to be imported without meeting Federal Motor Vehicle Safety Standards (FMVSS).
+      </p>
+      <img src="images/shipping_boat.png"
+           alt="A container ship docked at an industrial dock in front of a city skyline">
+    </section>
+
+    <!-- SECTION 3: Import checker -->
+     <section id="eligibility">
+      <h2>Can I Import It Yet?</h2>
+      <label for="car-year">Car's model year:</label>
+      <input type="number" id="car-year" min="1950" max="2026" placeholder="e.g. 1999">
+      <button id="check-btn" type="button">Check Eligibility</button>
+      <p id="result" aria-live="polite">Enter a model year, then click 'Check Eligibility'</p>
+    </section>
+
+  </main>
+
+  <!--  FOOTER -->
+  <footer>
+    <p><a href="#top">Back to the top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
