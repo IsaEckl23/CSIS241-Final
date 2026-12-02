@@ -24,3 +24,26 @@ function checkEligibility() {
 }
 
 checkBtn.addEventListener("click", checkEligibility);
+
+
+// CART CALCULATOR
+
+const rimsButton = document.querySelector("#rims");
+const total = document.querySelector("#total");
+
+let numTotal = 0;
+let rimsData = [rimsButton, 200, 0];
+
+function cartUpdate(data) {
+  if (data[2] === 0) {
+    numTotal += data[1];
+    total.textContent = "$" + numTotal;
+    data[2] += 1;
+  } else if (data[2] === 1) {
+    numTotal -= data[1];
+    total.textContent = "$" + numTotal;
+    data[2] -= 1;
+  }
+}
+
+rimsButton.addEventListener("click", () => cartUpdate(rimsData));
