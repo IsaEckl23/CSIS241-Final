@@ -1,1 +1,25 @@
-/* stylesheet */
+.partbox {
+    display: grid;
+    grid-template-columns: 20% 1fr 1fr;
+    border: 5px solid black;
+    border-radius: 15px;
+    margin: 2rem;
+}
+
+.cartimg {
+    height: 10rem;
+    width: auto;
+    border: 5px solid white;
+    border-radius: 15px;
+    margin: 4px;
+}
+
+.addtocart {
+    margin: auto;
+}
+
+@media (max-width: 376px) {
+    .partbox {
+        grid-template-columns: 1fr;
+    }
+}
