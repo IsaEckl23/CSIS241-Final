@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JDM Cars & Parts | Cars</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER + NAV (same as index, but aria-current moved to Cars) -->
+  <header id="top">
+    <h1>JDM Cars & Parts</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cars.html" aria-current="page">Cars</a></li>
+        <li><a href="cart.html">Parts Market</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SECTION 1: Car list -->
+    <section id="car-list">
+      <h2>Popular JDM Cars</h2>
+      <p>Tap the star on any car you're interested in. Your picks are saved.</p>
+
+      <div class="car-grid">
+
+        <!-- CAR 1 -->
+        <article class="car-card">
+          <img src="images/supra.jpg"
+               alt="A red Toyota Supra MK4 with the targa roof off, parked on a cobblestone street">
+          <h3>Toyota Supra MK4</h3>
+          <p>Years: 1993–2002</p>
+          <p>Engine: 2JZ-GTE twin-turbo inline-6</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Toyota Supra MK4">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 2 -->
+        <article class="car-card">
+          <img src="images/rx7.jpg"
+               alt="A red Mazda RX-7 FD parked on the grass at a car show">
+          <h3>Mazda RX-7 FD</h3>
+          <p>Years: 1992–2002</p>
+          <p>Engine: 13B-REW twin-turbo rotary</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Mazda RX-7 FD">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 3 -->
+        <article class="car-card">
+          <img src="images/evo6.jpg"
+               alt="A white Mitsubishi Lancer Evolution VI shown from the side in a parking lot">
+          <h3>Mitsubishi Lancer Evo VI</h3>
+          <p>Years: 1999–2001</p>
+          <p>Engine: 4G63 turbo inline-4</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Mitsubishi Lancer Evo VI">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 4 -->
+        <article class="car-card">
+          <img src="images/r34.jpg"
+               alt="A black Nissan Skyline GT-R R34 parked in front of a brick building">
+          <h3>Nissan Skyline GT-R R34</h3>
+          <p>Years: 1999–2002</p>
+          <p>Engine: RB26DETT twin-turbo inline-6</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Nissan Skyline GT-R R34">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 5 -->
+        <article class="car-card">
+          <img src="images/nsx.jpg"
+               alt="A red first-generation Honda NSX shown from the side in a parking lot">
+          <h3>Honda NSX</h3>
+          <p>Years: 1990–2005</p>
+          <p>Engine: C30A / C32B V6</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Honda NSX">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 6 -->
+        <article class="car-card">
+          <img src="images/silvia.jpg"
+               alt="A silver Nissan Silvia S15 with white wheels parked on a street">
+          <h3>Nissan Silvia S15</h3>
+          <p>Years: 1999–2002</p>
+          <p>Engine: SR20DET turbo inline-4</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Nissan Silvia S15">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 7 -->
+        <article class="car-card">
+          <img src="images/ae86.jpg"
+               alt="An orange Toyota AE86 shown from the side on a road">
+          <h3>Toyota AE86 Sprinter Trueno</h3>
+          <p>Years: 1983–1987</p>
+          <p>Engine: 4A-GE inline-4</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Toyota AE86 Sprinter Trueno">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 8 -->
+        <article class="car-card">
+          <img src="images/180sx.jpg"
+               alt="A white Nissan 180SX parked on a city street">
+          <h3>Nissan 180SX</h3>
+          <p>Years: 1989–1998</p>
+          <p>Engine: CA18DET / SR20DET turbo inline-4</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Nissan 180SX">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 9 -->
+        <article class="car-card">
+          <img src="images/s2000.jpg"
+               alt="A blue Honda S2000 convertible with the top down and black wheels, parked under a tree">
+          <h3>Honda S2000</h3>
+          <p>Years: 1999–2009</p>
+          <p>Engine: F20C / F22C1 inline-4</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Honda S2000">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 10 -->
+        <article class="car-card">
+          <img src="images/impreza.jpg"
+               alt="A blue Subaru Impreza WRX STI with gold wheels in a parking lot">
+          <h3>Subaru Impreza WRX STI (GC8)</h3>
+          <p>Years: 1994–2000</p>
+          <p>Engine: EJ20 turbo flat-4</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Subaru Impreza WRX STI (GC8)">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 11 -->
+        <article class="car-card">
+          <img src="images/gto.jpg"
+               alt="A red Mitsubishi 3000GT VR-4 parked in front of a stone wall">
+          <h3>Mitsubishi GTO / 3000GT</h3>
+          <p>Years: 1990–2000</p>
+          <p>Engine: 6G72 twin-turbo V6</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Mitsubishi GTO / 3000GT">☆ Favorite</button>
+        </article>
+
+        <!-- CAR 12 -->
+        <article class="car-card">
+          <img src="images/civic.jpg"
+               alt="A white Honda Civic Type R EK9 in a parking lot">
+          <h3>Honda Civic Type R (EK9)</h3>
+          <p>Years: 1997–2000</p>
+          <p>Engine: B16B inline-4</p>
+          <p>Est. import cost: $______</p>
+          <button class="fav-btn" type="button" data-car="Honda Civic Type R (EK9)">☆ Favorite</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SECTION 2: My Favorites (JS fills this list in) -->
+    <section id="my-favorites">
+      <h2>My Favorites</h2>
+      <ul id="fav-list">
+        <li>No favorites yet. Tap a star above to add one.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><a href="#top">Back to the top</a></p>
+  </footer>
+
+  <script src="carscript.js"></script>
+</body>
+</html>
