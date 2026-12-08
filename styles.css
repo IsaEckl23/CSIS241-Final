@@ -22,9 +22,31 @@ img {
 
 /* ---------- HEADER + NAV ---------- */
 header {
-  background-color: #c8102e;
-  padding: 1rem;
+  padding: 3rem 1rem;
   text-align: center;
+  background-image:
+    linear-gradient(to bottom, transparent 40%, #111111 85%),     /* The gradient to stop the header img from getting cut off at the bottom */
+    url("images/Wispy White Smoke Ribbon.png");
+  background-repeat: no-repeat;
+  background-size: 100% 110%, cover;
+  background-position: top, center 55%;
+}
+
+/* Added dark shadow around nav so the text stays readable on top of the white smoke */
+header h1,
+header nav a {
+  text-shadow: 0 0 6px #000000, 0 0 12px #000000;
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+/* Smaller title on phones so it doesn't take up the whole screen */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2rem;
+  }
 }
 
 nav ul {
@@ -41,6 +63,7 @@ nav a {
   color: #f2f2f2;
   text-decoration: none;
   font-weight: bold;
+  font-size: 1.25rem;
 }
 
 
@@ -60,7 +83,7 @@ section {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-  outline: 3px solid #ffcc00;
+  outline: 3px solid #c98bec;
   outline-offset: 3px;
 }
 
@@ -70,7 +93,8 @@ button {
   background-color: #c8102e;
   color: #f2f2f2;
   border: none;
-  padding: 0.5rem 1rem;
+  padding: 1rem 1rem;
+  margin-left: 0.5rem;
   cursor: pointer;
 }
 
@@ -114,4 +138,147 @@ footer a {
     .partbox {
         grid-template-columns: 1fr;
     }
+}
+
+/* ---------- CAR CARDS (cars.html) ---------- */
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.car-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;      /* crops instead of stretching */
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .car-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.car-card {
+  background-color: #1c1c1c;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;   /* Button sits on bottom */
+}
+
+.car-card h3 {
+  margin: 0.75rem 0 0.25rem;
+}
+
+/* Years + engine: smaller, gray text */
+.car-specs p {
+  margin: 0.15rem 0;
+  color: #bbbbbb;
+  font-size: 0.95rem;
+}
+
+/* Price box: separated from the specs by a line */
+.car-prices {
+  margin: 0.75rem 0 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #333333;
+}
+
+/* Label on the left, price on the right */
+.car-prices p {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.25rem 0;
+}
+
+/* Total stands out from rest */
+.car-prices .price-total {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed #444444;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #ffffff;
+}
+
+.car-card .fav-btn {
+  margin-top: auto;
+  margin-left: 0;
+  align-self: flex-start;
+}
+
+/* Lighter favorite button when the mouse is over it */
+.fav-btn:hover {
+  background-color: #e0213f;
+}
+
+/* Darker while clicking (hold), and when the car is a favorite */
+.fav-btn:active,
+.fav-btn[aria-pressed="true"] {
+  background-color: #8f0b20;
+}
+
+/* Car list on the left, favorites on the right */
+.main-wide {
+  max-width: none;
+  padding: 1rem 2rem;
+}
+
+.cars-layout {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 1000px) minmax(280px, 1fr);  /* empty space | cars | favorites */
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Cars go in the middle column, favorites in the right column against the edge */
+#car-list {
+  grid-column: 2;
+}
+
+#my-favorites {
+  grid-column: 3;
+  justify-self: end;
+  width: 280px;
+  margin-right: 6rem;
+}
+
+#my-favorites {
+  background-color: #1c1c1c;
+  border-radius: 12px;
+  padding: 1rem;
+  position: sticky;   /* stays in view while scrolling through the cars */
+  top: 1rem;
+}
+
+#my-favorites h2 {
+  margin-top: 0;
+}
+
+#fav-list {
+  padding-left: 1.2rem;
+}
+
+#fav-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Tablets and phones: favorites go underneath the cars */
+@media (max-width: 900px) {
+  .cars-layout {
+    grid-template-columns: 1fr;
+  }
+
+  #car-list,
+  #my-favorites {
+    grid-column: auto;
+    width: auto;
+    margin-right: 0;
+  }
+
+  #my-favorites {
+    position: static;
+  }
 }
