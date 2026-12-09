@@ -114,30 +114,103 @@ footer a {
 }
 
 /* ---------- PARTS (Isaac) ---------- */
-.partbox {
-    display: grid;
-    grid-template-columns: 20% 1fr 1fr;
-    border: 5px solid black;
-    border-radius: 15px;
-    margin: 2rem;
+.market {
+  display: grid;
+  grid-template: repeat(4, 1fr), 1fr 1fr;
+  padding: 1rem;
+  margin: -1rem;
+  gap: 2rem;
 }
 
-.cartimg {
-    height: 10rem;
-    width: auto;
-    border: 5px solid white;
-    border-radius: 15px;
-    margin: 4px;
+.cartbox {
+  grid-area: 1 / 2 / 5 / 3;
+  position: sticky;
+  top: 0;
+  height: fit-content;
+  width: 22rem;
+  background-color: #2a2a2a;
+  padding: 1rem;
+  border: 2px solid #c8102e;
+  border-radius: 15px;
+}
+
+.partbox {
+  grid-column: 1 / 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  background-color: #2a2a2a;
+  border: 2px solid #c8102e;
+  border-radius: 15px;
+}
+
+.partimg {
+  height: 10rem;
+  width: auto;
+  background-color: #dadada;
+  border: 2px solid #2a2a2a;
+  border-radius: 10px;
+  margin: 4px;
+}
+
+.partdesc {
+  justify-self: left;
 }
 
 .addtocart {
-    margin: auto;
+  margin: auto;
+  justify-items: center;
+}
+
+.addressrow {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px;
+}
+
+.addressrow input {
+  height: 1.75rem;
+}
+
+#submit {
+  width: 100%;
 }
 
 @media (max-width: 376px) {
-    .partbox {
-        grid-template-columns: 1fr;
-    }
+  .market {
+    grid-template: repeat(5, 1fr), 1fr;
+  }
+  
+  .cartbox {
+    grid-column: 1 / 2;
+    grid-row: -2 / -1;
+    width: auto;
+  }
+
+  .partbox {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    height: 35rem;
+    padding: 1rem;
+  }
+
+  .partimg {
+    height: auto;
+    width: 97%;
+  }
+
+  .partdesc {
+    margin-top: -4rem;
+  }
+
+  .addtocart {
+    margin-top: -4rem;
+  }
+
+  .addressrow {
+    flex-direction: column;
+    justify-content: left;
+  }
 }
 
 /* ---------- CAR CARDS (cars.html) ---------- */
@@ -210,7 +283,7 @@ footer a {
 }
 
 /* Lighter favorite button when the mouse is over it */
-.fav-btn:hover {
+button:hover {
   background-color: #e0213f;
 }
 

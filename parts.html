@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JDM Cars & Parts | Parts</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <!-- Header and Nav -->
+        <header id="#top">
+            <h1>JDM Cars & Parts</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cars.html">Cars</a></li>
+                    <li><a href="cart.html">Parts</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <!-- Section 1: Short Description -->
+            <section>
+
+            </section>
+            <div class="market">
+                <!-- Parts Listings -->
+                <div class="partbox">
+                    <img class="partimg" src="images/rims.png" alt="">
+                    <section class="partdesc">
+                        <p>Lightweight chrome 6-spoke rims featuring increased airflow for your brakes</p>
+                    </section>
+                    <div class="addtocart">
+                        <p>$1200</p>
+                        <button id="rims">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="partbox">
+                    <img class="partimg" src="images/spoil.png" alt="">
+                    <section>
+                        <p>Rear bolt on spoiler, perfect for generating pleanty of downforce to keep your tires planted</p>
+                    </section>
+                    <div class="addtocart">
+                        <p>$175</p>
+                        <button id="spoil">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="partbox">
+                    <img class="partimg" src="images/fbump.png" alt="">
+                        <p>Custom front bumper to add an aggressive look and stand out at the meet</p>
+                    </section>
+                    <div class="addtocart">
+                        <p>$350</p>
+                        <button id="fbump">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="partbox">
+                    <img class="partimg" src="images/rbump.png" alt="">
+                    <section>
+                        <p>Custom rear bumper to show off your exhaust setup and tie your look together</p>
+                    </section>
+                    <div class="addtocart">
+                        <p>$300</p>
+                        <button id="rbump">Add To Cart</button>
+                    </div>
+                </div>
+                <!-- Checkout area -->
+                <div class="cartbox">
+                    <p id="total">Total: $0</p><br>
+                    <form id="address">
+                        <div class="addressrow">
+                            <label for="name">Full Name:</label>
+                            <input id="name" type="text">
+                        </div>
+                        <div class="addressrow">
+                            <label for="line1">Address Line 1:</label>
+                            <input id="line1" type="text">
+                        </div>
+                        <div class="addressrow">
+                            <label for="line2">Address Line 2:</label>
+                            <input id="line2" type="text">
+                        </div>
+                        <div class="addressrow">
+                            <label for="city">City:</label>
+                            <input id="city" type="text">
+                        </div>
+                        <div class="addressrow">
+                            <label for="state">State:</label>
+                            <input id="state" type="text">
+                        </div>
+                        <div class="addressrow">
+                            <label for="line1">Zip Code:</label>
+                            <input id="line1" type="text">
+                        </div>
+                        <br><button id="submit">Complete Purchase</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer>
+            <a href="#top">Back to the top</a>
+        </footer>
+        <script src="partscript.js"></script>
+    </body>
+</html>
