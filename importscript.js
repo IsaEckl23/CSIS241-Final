@@ -31,3 +31,10 @@ yearInput.addEventListener("input", function () {
     yearInput.value = yearInput.value.slice(0, 4);
   }
 });
+
+// Press Enter in the year box to check, same as clicking the button
+yearInput.addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    checkEligibility();
+  }
+});

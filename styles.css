@@ -320,7 +320,7 @@ footer a {
 
 .cars-layout {
   display: grid;
-  grid-template-columns: 1fr minmax(0, 1000px) minmax(280px, 1fr);  /* empty space | cars | favorites */
+  grid-template-columns: 1fr minmax(0, 1000px) minmax(380px, 1fr);  /* (380px = 280px box + 6rem margin, so it never overlaps) */
   gap: 2rem;
   align-items: start;
 }
@@ -357,8 +357,16 @@ footer a {
   margin-bottom: 0.5rem;
 }
 
+/* Medium screens: 2 cars per row so the cards don't get squished */
+@media (min-width: 1101px)
+   and (max-width: 1400px) {
+  .car-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* Tablets and phones: favorites go underneath the cars */
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .cars-layout {
     grid-template-columns: 1fr;
   }
