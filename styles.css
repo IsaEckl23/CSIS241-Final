@@ -92,10 +92,16 @@ input:focus-visible {
 button {
   background-color: #c8102e;
   color: #f2f2f2;
-  border: none;
+  border: 1px solid #c8102e;
+  border-radius: 10px;
   padding: 1rem 1rem;
   margin-left: 0.5rem;
   cursor: pointer;
+}
+
+/* Lighter favorite button when the mouse is over it */
+button:hover {
+  background-color: #e0213f;
 }
 
 input {
@@ -113,7 +119,8 @@ footer a {
   color: #ffcc00;
 }
 
-/* ---------- PARTS (Isaac) ---------- */
+/* ---------- PARTS (parts.html) (Isaac) ---------- */
+/* Supergrid for entire market */
 .market {
   display: grid;
   grid-template: repeat(4, 1fr), 1fr 1fr;
@@ -122,41 +129,48 @@ footer a {
   gap: 2rem;
 }
 
+/* Subgrid for cart "box" */
 .cartbox {
   grid-area: 1 / 2 / 5 / 3;
   position: sticky;
   top: 0;
   height: fit-content;
   width: 22rem;
-  background-color: #2a2a2a;
+  background-color: #1c1c1c;
   padding: 1rem;
-  border: 2px solid #c8102e;
-  border-radius: 15px;
+  border-radius: 12px;
 }
 
+/* Subgrid for part "boxes" */
 .partbox {
   grid-column: 1 / 2;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 1rem;
-  background-color: #2a2a2a;
-  border: 2px solid #c8102e;
-  border-radius: 15px;
+  background-color: #1c1c1c;
+  border-radius: 12px;
 }
 
 .partimg {
   height: 10rem;
   width: auto;
-  background-color: #dadada;
-  border: 2px solid #2a2a2a;
+  background-color: #a0a0a0;
   border-radius: 10px;
   margin: 4px;
 }
 
 .partdesc {
-  justify-self: left;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  border-left: 1px solid #333333;
+  border-right: 1px solid #333333;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  margin-left: -1rem;
+  margin-right: -1rem;
 }
 
+/* Add to cart button */
 .addtocart {
   margin: auto;
   justify-items: center;
@@ -176,6 +190,7 @@ footer a {
   width: 100%;
 }
 
+/* Media sizing for phone */
 @media (max-width: 376px) {
   .market {
     grid-template: repeat(5, 1fr), 1fr;
@@ -185,12 +200,13 @@ footer a {
     grid-column: 1 / 2;
     grid-row: -2 / -1;
     width: auto;
+    position: static;
   }
 
   .partbox {
     grid-template-columns: 1fr;
     grid-template-rows: auto auto auto;
-    height: 35rem;
+    height: 37rem;
     padding: 1rem;
   }
 
@@ -200,11 +216,19 @@ footer a {
   }
 
   .partdesc {
-    margin-top: -4rem;
+    padding-left: 0;
+    padding-right: 0;
+    border-top: 1px solid #333333;
+    border-bottom: 1px solid #333333;
+    border-left: none;
+    border-right: none;
+    margin-bottom: 0;
+    margin-left: 1rem;
+    margin-right: 1rem;
   }
 
   .addtocart {
-    margin-top: -4rem;
+    margin-top: -1rem;
   }
 
   .addressrow {
@@ -280,11 +304,6 @@ footer a {
   margin-top: auto;
   margin-left: 0;
   align-self: flex-start;
-}
-
-/* Lighter favorite button when the mouse is over it */
-button:hover {
-  background-color: #e0213f;
 }
 
 /* Darker while clicking (hold), and when the car is a favorite */
