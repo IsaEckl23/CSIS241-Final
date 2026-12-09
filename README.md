@@ -1,2 +1,44 @@
-# CSIS241-Final
-Final Project Repo
+# JDM Cars & Parts
+
+CSIS 241 Final Project by Brant and Isaac
+
+## About
+
+This site is for people who want to import a JDM car from Japan. It shows if a car is old enough to import (the 25-year rule), what popular JDM cars cost to bring over, and has a parts market.
+
+- `index.html`: what JDM is, the 25-year rule, and an eligibility checker
+- `cars.html`: 12 JDM cars with prices and import costs, plus a favorites list
+- `cart.html`: parts market with a cart
+
+## JavaScript
+
+**1. Saved favorites (`carscript.js`)**
+New technique used: `localStorage`. Clicking Favorite on a car adds it to the My Favorites box and darkens the button. The list is saved with `localStorage`, so it's still there after you leave and come back. This helps visitors keep a shortlist of cars they're comparing.
+
+**2. Live year limit (`importscript.js`)**
+New technique used: the `input` event. The year box stops you from typing more than 4 digits, using `.slice(0, 4)` every time a key is typed. This prevents typos before you click the button.
+
+Other JS: the eligibility checker (`checkEligibility()`) uses an if/else to show "Eligible" or how many years are left. The cart (Isaac) adds and removes part prices from a total.
+
+## Nielsen's heuristics
+
+| Heuristic | Example from our site | Works or needs improvement |
+|---|---|---|
+| Visibility of system status | Favorite button turns darker and shows ★, and the car appears in My Favorites right away | Works |
+| Error prevention | Year box won't take more than 4 digits | Needs improvement: a 3-digit year like 199 still gets through |
+| User control and freedom | Click Favorite again to remove a car | Works |
+| Consistency and standards | Same header, nav, and button colors on each page | Needs improvement: the cart page nav only has Home |
+| Recognition rather than recall | Favorites box stays on screen while scrolling, so you don't have to remember your picks | Works |
+
+## Testing
+
+We checked every page at 375px and 1200px. None of them scroll sideways, and the cars page switches to one column on small screens. We pressed Tab through each page, and every link and button could be reached with the purple focus outline showing.
+
+## Outsider testing
+
+Task: "Find a favorite car that's legal to import right now and figure out about how much it would cost."
+
+| Tester | What they did | Finished? | What we learned |
+|---|---|---|---|
+| 1 | TODO | TODO | TODO |
+| 2 | TODO | TODO | TODO |

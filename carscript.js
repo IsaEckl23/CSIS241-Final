@@ -26,7 +26,7 @@ function showFavorites() {
   favList.innerHTML = "";   // clear the old list first
 
   if (favorites.length === 0) {
-    // YOUR TURN: message to show when there are no favorites
+    // Message to show when there are no favorites
     favList.innerHTML = "<li>No favorites added.<br>Click the Favorite button to add!</li>";
   } else {
     for (let i = 0; i < favorites.length; i++) {
