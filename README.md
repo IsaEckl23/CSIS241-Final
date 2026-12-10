@@ -2,6 +2,8 @@
 
 CSIS 241 Final Project by Brant and Isaac
 
+**Target mastery:** Advanced
+
 ## About
 
 This site is for people who want to import a JDM car from Japan. It shows if a car is old enough to import (the 25-year rule), what popular JDM cars cost to bring over, and has a parts market.
@@ -27,7 +29,7 @@ Other JS: the eligibility checker (`checkEligibility()`) uses an if/else to show
 | Visibility of system status | Favorite button turns darker and shows ★, and the car appears in My Favorites right away | Works |
 | Error prevention | Year box won't take more than 4 digits | Needs improvement: a 3-digit year like 199 still gets through |
 | Error prevention | Address lines in cart can be left blank | Needs improvement: prevent submission with blank fields |
-| Error recovery | Cart doesn't save on refresh | Needs improvement: add cache to parts.html |
+| Help users recognize, diagnose, and recover from errors | Cart doesn't save on refresh | Needs improvement: add cache to parts.html |
 | User control and freedom | Click Favorite again to remove a car | Works |
 | Consistency and standards | Same header, nav, and button colors on each page | Works |
 | Recognition rather than recall | Favorites box stays on screen while scrolling, so you don't have to remember your picks | Works |
@@ -43,4 +45,25 @@ Task: "Find a favorite car that's legal to import right now and figure out about
 | Tester | What they did | Finished? | What we learned |
 |---|---|---|---|
 | 1. Aida D. | Checked if the year 2004 could be imported. Added a favorite car (Nissan Skyline GT-R R34). Picked parts and completed purchase. | Yes - Tester found it easy to use and navigate. | Navigation and features made sense without directions. |
-| 2. Alaina M. | Checked the years 2004, 2010, 1980, 2001. Added and removed fav cars (Toyota AE86, Toyota Supra). Picked some parts and submited purchase. | Yes - Was able to interact and understand everything without guidance. | 25 year rule was slighly confusing. |
+| 2. Alaina M. | Checked the years 2004, 2010, 1980, 2001. Added and removed fav cars (Toyota AE86, Toyota Supra). Picked some parts and submited purchase. | Yes - Was able to interact and understand everything without guidance. | 25 year rule was slightly confusing. |
+
+## Each member's work
+
+**Brant**
+- `index.html` and `importscript.js`
+- `cars.html` and `carscript.js`
+- `styles.css`: base styles
+- README
+
+**Isaac**
+- Set up the GitHub repo
+- `parts.html` and `partscript.js`
+- `styles.css`: parts page styles
+
+**Both:** planning the site, testing at 375px/1200px/Tab, and outsider testing
+
+## AI use
+
+Brant used Claude (Anthropic AI assistant, claude.ai) for:
+- Fixing CSS layout problems (header image)
+- Finding free-to-use car photos on Wikimedia Commons and looking up recent sale prices
