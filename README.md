@@ -18,7 +18,7 @@ New technique used: `localStorage`. Clicking Favorite on a car adds it to the My
 **2. Live year limit (`importscript.js`)**
 New technique used: the `input` event. The year box stops you from typing more than 4 digits, using `.slice(0, 4)` every time a key is typed. This prevents typos before you click the button.
 
-Other JS: the eligibility checker (`checkEligibility()`) uses an if/else to show "Eligible" or how many years are left. The cart (`cartUpdate`)(Isaac) adds and removes part prices from a total and changes button text.
+Other JS: the eligibility checker (`checkEligibility()`) uses an if/else to show "Eligible" or how many years are left. The cart (`cartUpdate()`)(Isaac) adds and removes part prices from a total and changes button text.
 
 ## Nielsen's heuristics
 
@@ -27,7 +27,7 @@ Other JS: the eligibility checker (`checkEligibility()`) uses an if/else to show
 | Visibility of system status | Favorite button turns darker and shows ★, and the car appears in My Favorites right away | Works |
 | Error prevention | Year box won't take more than 4 digits | Needs improvement: a 3-digit year like 199 still gets through |
 | Error prevention | Address lines in cart can be left blank | Needs improvement: prevent submission with blank fields |
-| Error recovery | Cart doesn't save on refresh | Needs improvement: add cache to part.html |
+| Error recovery | Cart doesn't save on refresh | Needs improvement: add cache to parts.html |
 | User control and freedom | Click Favorite again to remove a car | Works |
 | Consistency and standards | Same header, nav, and button colors on each page | Works |
 | Recognition rather than recall | Favorites box stays on screen while scrolling, so you don't have to remember your picks | Works |
