@@ -8,7 +8,7 @@ This site is for people who want to import a JDM car from Japan. It shows if a c
 
 - `index.html`: what JDM is, the 25-year rule, and an eligibility checker
 - `cars.html`: 12 JDM cars with prices and import costs, plus a favorites list
-- `part.html`: parts market with a cart
+- `parts.html`: parts market with a cart
 
 ## JavaScript
 
@@ -26,7 +26,7 @@ Other JS: the eligibility checker (`checkEligibility()`) uses an if/else to show
 |---|---|---|
 | Visibility of system status | Favorite button turns darker and shows ★, and the car appears in My Favorites right away | Works |
 | Error prevention | Year box won't take more than 4 digits | Needs improvement: a 3-digit year like 199 still gets through |
-| Error prevention | Address lines in part.html can be left blank | Needs improvement: prevent submission with blank fields |
+| Error prevention | Address lines in cart can be left blank | Needs improvement: prevent submission with blank fields |
 | Error recovery | Cart doesn't save on refresh | Needs improvement: add cache to part.html |
 | User control and freedom | Click Favorite again to remove a car | Works |
 | Consistency and standards | Same header, nav, and button colors on each page | Works |
