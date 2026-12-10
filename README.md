@@ -59,6 +59,7 @@ Task: "Find a favorite car that's legal to import right now and figure out about
 - Set up the GitHub repo
 - `parts.html` and `partscript.js`
 - `styles.css`: parts page styles
+- README
 
 **Both:** planning the site, testing at 375px/1200px/Tab, and outsider testing
 
