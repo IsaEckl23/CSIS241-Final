@@ -36,9 +36,9 @@ We checked every page at 375px and 1200px. None of them scroll sideways, and the
 
 ## Outsider testing
 
-Task: "Find a favorite car that's legal to import right now and figure out about how much it would cost."
+Task: "Find a favorite car that's legal to import right now and figure out about how much it would cost. Pick a part to add to cart and complete purchase."
 
 | Tester | What they did | Finished? | What we learned |
 |---|---|---|---|
-| 1 | TODO | TODO | TODO |
+| 1. Aida D. | Checked if the year 2004 could be imported. Added a favorite car (Nissan Skyline GT-R R34). Picked parts and completed purchase. | Yes - Tester found it easy to use and navigate. | Navigation and features made sense without directions. |
 | 2 | TODO | TODO | TODO |
